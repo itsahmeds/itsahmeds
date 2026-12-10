@@ -1,5 +1,5 @@
 {
-"total": 3925,
+"total": 4043,
 "weeks": [
 0,
 0,
@@ -52,7 +52,7 @@
 44,
 69,
 158,
-248
+366
 ],
 "months": [
 [
@@ -108,13 +108,13 @@
 "dec"
 ]
 ],
-"last30": 584,
+"last30": 702,
 "longest": 19,
 "busiest": "wed",
-"active": 195,
-"ndays": 368,
-"peak": 351,
-"peakIdx": 44,
-"peakMonth": "oct",
-"last": "9 dec 2026"
+"active": 196,
+"ndays": 369,
+"peak": 366,
+"peakIdx": 51,
+"peakMonth": "dec",
+"last": "10 dec 2026"
 }
